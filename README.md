@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Zen Journal API 🧘
 
 A FastAPI-based journal API deployed on AWS using a private EC2 instance and Amazon RDS MySQL.
