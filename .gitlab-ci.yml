@@ -1,0 +1,17 @@
+image: python:3.14.6-slim
+
+stages:
+  - verify
+
+verify_application:
+  stage: verify
+  tags:
+    - zen-docker
+  
+  script:
+    - echo "Starting Zen Journal CI pipeline"
+    - python --version
+    - pip install --no-cache-dir -r requirements.txt
+    - cd app
+    - python -c "from main import app; print('FastAPI application imported successfully!')"
+    - echo "Application verification completed!"
